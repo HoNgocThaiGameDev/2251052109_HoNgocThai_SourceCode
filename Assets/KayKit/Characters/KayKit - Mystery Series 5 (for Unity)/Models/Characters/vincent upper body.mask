@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: vincent upper body
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Protagonist_B_ArmLeft
+    m_Weight: 1
+  - m_Path: Protagonist_B_ArmRight
+    m_Weight: 1
+  - m_Path: Protagonist_B_Backpack
+    m_Weight: 1
+  - m_Path: Protagonist_B_Body
+    m_Weight: 1
+  - m_Path: Protagonist_B_Head
+    m_Weight: 1
+  - m_Path: Protagonist_B_LegLeft
+    m_Weight: 1
+  - m_Path: Protagonist_B_LegRight
+    m_Weight: 1
+  - m_Path: Rig_Medium
+    m_Weight: 0
+  - m_Path: Rig_Medium/root
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/head
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_l/lowerarm_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_l/lowerarm_l/wrist_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_l/lowerarm_l/wrist_l/hand_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_l/lowerarm_l/wrist_l/hand_l/handslot_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_r/lowerarm_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_r/lowerarm_r/wrist_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_r/lowerarm_r/wrist_r/hand_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/spine/chest/upperarm_r/lowerarm_r/wrist_r/hand_r/handslot_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_l/lowerleg_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_l/lowerleg_l/foot_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_l/lowerleg_l/foot_l/toes_l
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_r/lowerleg_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_r/lowerleg_r/foot_r
+    m_Weight: 1
+  - m_Path: Rig_Medium/root/hips/upperleg_r/lowerleg_r/foot_r/toes_r
+    m_Weight: 1

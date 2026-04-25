@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "765698168619",
+    "firebase_url": "https://hypergunner-15928-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "hypergunner-15928",
+    "storage_bucket": "hypergunner-15928.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:765698168619:android:0f93557be71ac73ff9176e",
+        "android_client_info": {
+          "package_name": "com.DefaultCompany.HyperGunner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "765698168619-b5bcgiug7qt5qfargp80ds0hd3hbp5ip.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.DefaultCompany.HyperGunner",
+            "certificate_hash": "9288b81445de97c639b3cc893117e8679698b1a8"
+          }
+        },
+        {
+          "client_id": "765698168619-tp0kk1io07ngtogs8n5uo068nft2mtp0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF7RbnD2wTqMX-lzjvdEtgqIO67VJ2hyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "765698168619-tp0kk1io07ngtogs8n5uo068nft2mtp0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

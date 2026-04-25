@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="firebase_database_url" translatable="false">https://hypergunner-15928-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+  <string name="gcm_defaultSenderId" translatable="false">765698168619</string>
+  <string name="google_storage_bucket" translatable="false">hypergunner-15928.firebasestorage.app</string>
+  <string name="project_id" translatable="false">hypergunner-15928</string>
+  <string name="google_api_key" translatable="false">AIzaSyCF7RbnD2wTqMX-lzjvdEtgqIO67VJ2hyg</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCF7RbnD2wTqMX-lzjvdEtgqIO67VJ2hyg</string>
+  <string name="google_app_id" translatable="false">1:765698168619:android:0f93557be71ac73ff9176e</string>
+  <string name="default_android_client_id" translatable="false">765698168619-b5bcgiug7qt5qfargp80ds0hd3hbp5ip.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">765698168619-tp0kk1io07ngtogs8n5uo068nft2mtp0.apps.googleusercontent.com</string>
+</resources>

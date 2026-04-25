@@ -1,0 +1,844 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1787517260504309947
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1703572555405703979}
+  - component: {fileID: 8819866430124702406}
+  m_Layer: 0
+  m_Name: LanguageManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1703572555405703979
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787517260504309947}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8819866430124702406
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1787517260504309947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b6d7b5fb90b5541ad130e1e9f96387, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  disableTMPWarnings: 0
+  enableTextFormatting: 1
+  languageMode: 0
+  currentLanguageID: en
+  Languages:
+  - LanguageID: en
+    LanguageTitle: en
+    LanguageIcon: {fileID: 0}
+    changeFontOnSwap: 1
+    fontAssetTextMesh: {fileID: 11400000, guid: 26f40b59aceb7d947a4bac212b842b02, type: 2}
+    fontAsset: {fileID: 12800000, guid: 7573d72e78ae0e54abbedeba13e29117, type: 3}
+    applyBold: 1
+    applyUppercase: 0
+  - LanguageID: vi
+    LanguageTitle: vi
+    LanguageIcon: {fileID: 0}
+    changeFontOnSwap: 1
+    fontAssetTextMesh: {fileID: 11400000, guid: f467792048b6572478cd09ea8b9c5797, type: 2}
+    fontAsset: {fileID: 12800000, guid: 7b5976aaa9f0d4247b53304bc9332ace, type: 3}
+    applyBold: 1
+    applyUppercase: 0
+  TextEntries:
+  - TextID: login_login
+    Translations:
+    - LanguageID: en
+      TranslatedText: Login
+    - LanguageID: vi
+      TranslatedText: "\u0110\u0103ng nh\u1EADp"
+  - TextID: text_subtitle
+    Translations:
+    - LanguageID: en
+      TranslatedText: Log in or sign up to play!
+    - LanguageID: vi
+      TranslatedText: "\u0110\u0103ng nh\u1EADp ho\u1EB7c \u0111\u0103ng k\xFD \u0111\u1EC3
+        ch\u01A1i!"
+  - TextID: login_enter_email
+    Translations:
+    - LanguageID: en
+      TranslatedText: Enter your Email...
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADp Email c\u1EE7a b\u1EA1n..."
+  - TextID: login_enter_password
+    Translations:
+    - LanguageID: en
+      TranslatedText: Enter your Password...
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADp M\u1EADt kh\u1EA9u c\u1EE7a b\u1EA1n..."
+  - TextID: login_create_account
+    Translations:
+    - LanguageID: en
+      TranslatedText: Create Account
+    - LanguageID: vi
+      TranslatedText: "T\u1EA1o t\xE0i kho\u1EA3n"
+  - TextID: login_login_guest
+    Translations:
+    - LanguageID: en
+      TranslatedText: Login as guest
+    - LanguageID: vi
+      TranslatedText: "KH\xC1CH"
+  - TextID: login_or
+    Translations:
+    - LanguageID: en
+      TranslatedText: Or
+    - LanguageID: vi
+      TranslatedText: "Ho\u1EB7c"
+  - TextID: login_back_login
+    Translations:
+    - LanguageID: en
+      TranslatedText: RETURN
+    - LanguageID: vi
+      TranslatedText: "QUAY L\u1EA0I"
+  - TextID: login_tips
+    Translations:
+    - LanguageID: en
+      TranslatedText: Tips
+    - LanguageID: vi
+      TranslatedText: "M\u1EB9o"
+  - TextID: login_pass_tips
+    Translations:
+    - LanguageID: en
+      TranslatedText: A valid email format is required.\n It is recommended to use
+        a reasonably strong password,\n with more than 5 characters and a special
+        letter\n to prevent Firebase from rejecting it.
+    - LanguageID: vi
+      TranslatedText: "Y\xEAu c\u1EA7u \u0111\u1ECBnh d\u1EA1ng email h\u1EE3p l\u1EC7.\\n
+        B\u1EA1n n\xEAn s\u1EED d\u1EE5ng m\u1ED9t m\u1EADt kh\u1EA9u \u0111\u1EE7
+        m\u1EA1nh,\\n c\xF3 h\u01A1n 5 k\xFD t\u1EF1 v\xE0 m\u1ED9t k\xFD t\u1EF1
+        \u0111\u1EB7c bi\u1EC7t\\n \u0111\u1EC3 ng\u0103n Firebase t\u1EEB ch\u1ED1i."
+  - TextID: loading_loading
+    Translations:
+    - LanguageID: en
+      TranslatedText: Loading
+    - LanguageID: vi
+      TranslatedText: "\u0110ang t\u1EA3i"
+  - TextID: loading_tip
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Tip: Some Skills require specific Perks to reach maximum level
+        and evolve.'
+    - LanguageID: vi
+      TranslatedText: "M\u1EB9o: M\u1ED9t s\u1ED1 K\u1EF9 n\u0103ng y\xEAu c\u1EA7u
+        nh\u1EEFng \u0110\u1EB7c quy\u1EC1n nh\u1EA5t \u0111\u1ECBnh \u0111\u1EC3
+        \u0111\u1EA1t c\u1EA5p \u0111\u1ED9 t\u1ED1i \u0111a v\xE0 ti\u1EBFn h\xF3a."
+  - TextID: text_title_settings
+    Translations:
+    - LanguageID: en
+      TranslatedText: Settings
+    - LanguageID: vi
+      TranslatedText: "C\xE0i \u0111\u1EB7t"
+  - TextID: text_title_profile
+    Translations:
+    - LanguageID: en
+      TranslatedText: Profile
+    - LanguageID: vi
+      TranslatedText: "H\u1ED3 s\u01A1"
+  - TextID: text_title_favorite_character
+    Translations:
+    - LanguageID: en
+      TranslatedText: Favorite Character
+    - LanguageID: vi
+      TranslatedText: "Nh\xE2n v\u1EADt y\xEAu th\xEDch"
+  - TextID: text_title_change_icon
+    Translations:
+    - LanguageID: en
+      TranslatedText: Change Icon
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED5i Bi\u1EC3u t\u01B0\u1EE3ng"
+  - TextID: text_title_change_frame
+    Translations:
+    - LanguageID: en
+      TranslatedText: Change Frame
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED5i Khung"
+  - TextID: text_title_claim_coupons
+    Translations:
+    - LanguageID: en
+      TranslatedText: Claim Coupons
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADn M\xE3 gi\u1EA3m gi\xE1"
+  - TextID: text_title_logout
+    Translations:
+    - LanguageID: en
+      TranslatedText: Logout
+    - LanguageID: vi
+      TranslatedText: "\u0110\u0103ng xu\u1EA5t"
+  - TextID: text_subtitle_confirm_logout
+    Translations:
+    - LanguageID: en
+      TranslatedText: Are you sure you want to log out of your account?
+    - LanguageID: vi
+      TranslatedText: "B\u1EA1n c\xF3 ch\u1EAFc ch\u1EAFn mu\u1ED1n \u0111\u0103ng
+        xu\u1EA5t kh\u1ECFi t\xE0i kho\u1EA3n c\u1EE7a m\xECnh kh\xF4ng?"
+  - TextID: text_title_player_nickname
+    Translations:
+    - LanguageID: en
+      TranslatedText: Player Nickname
+    - LanguageID: vi
+      TranslatedText: "Bi\u1EC7t danh Ng\u01B0\u1EDDi ch\u01A1i"
+  - TextID: text_subtitle_change_nickname
+    Translations:
+    - LanguageID: en
+      TranslatedText: Change your player nickname
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED5i bi\u1EC7t danh ng\u01B0\u1EDDi ch\u01A1i c\u1EE7a
+        b\u1EA1n"
+  - TextID: text_subtitle_enter_nickname
+    Translations:
+    - LanguageID: en
+      TranslatedText: Enter new Nickname...
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADp Bi\u1EC7t danh m\u1EDBi..."
+  - TextID: text_title_cancel
+    Translations:
+    - LanguageID: en
+      TranslatedText: Cancel
+    - LanguageID: vi
+      TranslatedText: "H\u1EE7y"
+  - TextID: text_title_continue
+    Translations:
+    - LanguageID: en
+      TranslatedText: Continue
+    - LanguageID: vi
+      TranslatedText: "Ti\u1EBFp t\u1EE5c"
+  - TextID: text_title_claim
+    Translations:
+    - LanguageID: en
+      TranslatedText: Claim
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADn"
+  - TextID: text_title_redeem_coupon
+    Translations:
+    - LanguageID: en
+      TranslatedText: Redeem Coupon
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED5i M\xE3 gi\u1EA3m gi\xE1"
+  - TextID: text_subtitle_coupon_code
+    Translations:
+    - LanguageID: en
+      TranslatedText: Coupon Code
+    - LanguageID: vi
+      TranslatedText: "M\xE3 gi\u1EA3m gi\xE1"
+  - TextID: text_subtitle_enter_coupon
+    Translations:
+    - LanguageID: en
+      TranslatedText: Enter a new coupon code...
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADp m\xE3 gi\u1EA3m gi\xE1 m\u1EDBi..."
+  - TextID: text_title_audio_Settings
+    Translations:
+    - LanguageID: en
+      TranslatedText: Audio Settings
+    - LanguageID: vi
+      TranslatedText: "C\xE0i \u0111\u1EB7t \xC2m thanh"
+  - TextID: text_subtitle_main_volume
+    Translations:
+    - LanguageID: en
+      TranslatedText: Main Volume
+    - LanguageID: vi
+      TranslatedText: "\xC2m l\u01B0\u1EE3ng Ch\xEDnh"
+  - TextID: text_subtitle_sfx_volume
+    Translations:
+    - LanguageID: en
+      TranslatedText: SFX Volume
+    - LanguageID: vi
+      TranslatedText: "\xC2m l\u01B0\u1EE3ng Hi\u1EC7u \u1EE9ng"
+  - TextID: text_subtitle_ambience_volume
+    Translations:
+    - LanguageID: en
+      TranslatedText: Ambience Volume
+    - LanguageID: vi
+      TranslatedText: "\xC2m l\u01B0\u1EE3ng M\xF4i tr\u01B0\u1EDDng"
+  - TextID: text_title_language
+    Translations:
+    - LanguageID: en
+      TranslatedText: Language
+    - LanguageID: vi
+      TranslatedText: "Ng\xF4n ng\u1EEF"
+  - TextID: text_subtitle_change_language
+    Translations:
+    - LanguageID: en
+      TranslatedText: Change Language
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED5i Ng\xF4n ng\u1EEF"
+  - TextID: text_title_battlepass
+    Translations:
+    - LanguageID: en
+      TranslatedText: Battle Pass
+    - LanguageID: vi
+      TranslatedText: "S\u1ED5 S\u1EE9 M\u1EC7nh"
+  - TextID: text_title_premium_battlepass
+    Translations:
+    - LanguageID: en
+      TranslatedText: Premium Battle Pass
+    - LanguageID: vi
+      TranslatedText: "S\u1ED5 S\u1EE9 M\u1EC7nh Cao c\u1EA5p"
+  - TextID: text_title_buy_battlepass
+    Translations:
+    - LanguageID: en
+      TranslatedText: Buy Battle Pass
+    - LanguageID: vi
+      TranslatedText: "Mua S\u1ED5 S\u1EE9 M\u1EC7nh"
+  - TextID: text_title_buy_premium_battlepass
+    Translations:
+    - LanguageID: en
+      TranslatedText: Buy Premium Battle Pass
+    - LanguageID: vi
+      TranslatedText: "Mua S\u1ED5 Cao c\u1EA5p"
+  - TextID: text_title_buy
+    Translations:
+    - LanguageID: en
+      TranslatedText: Buy
+    - LanguageID: vi
+      TranslatedText: Mua
+  - TextID: text_title_free
+    Translations:
+    - LanguageID: en
+      TranslatedText: Free
+    - LanguageID: vi
+      TranslatedText: "Mi\u1EC5n ph\xED"
+  - TextID: text_title_end_season
+    Translations:
+    - LanguageID: en
+      TranslatedText: "The Battle Pass season has come to an end, but don\u2019t
+        worry! A brand new season packed with exciting rewards is just around the
+        corner!"
+    - LanguageID: vi
+      TranslatedText: "M\xF9a S\u1ED5 \u0111\xE3 k\u1EBFt th\xFAc, nh\u01B0ng \u0111\u1EEBng
+        lo l\u1EAFng! M\u1ED9t m\xF9a gi\u1EA3i ho\xE0n to\xE0n m\u1EDBi \u0111\u1EA7y
+        \u1EAFp nh\u1EEFng ph\u1EA7n th\u01B0\u1EDFng th\xFA v\u1ECB s\u1EAFp di\u1EC5n
+        ra!"
+  - TextID: text_title_shop
+    Translations:
+    - LanguageID: en
+      TranslatedText: SHOP
+    - LanguageID: vi
+      TranslatedText: "C\u1EECA H\xC0NG"
+  - TextID: text_title_characters
+    Translations:
+    - LanguageID: en
+      TranslatedText: CHARACTERS
+    - LanguageID: vi
+      TranslatedText: "NH\xC2N V\u1EACT"
+  - TextID: text_title_inventory
+    Translations:
+    - LanguageID: en
+      TranslatedText: Inventory
+    - LanguageID: vi
+      TranslatedText: "Kho \u0111\u1ED3"
+  - TextID: text_title_quests
+    Translations:
+    - LanguageID: en
+      TranslatedText: Quests
+    - LanguageID: vi
+      TranslatedText: "Nhi\u1EC7m v\u1EE5"
+  - TextID: text_title_ranking
+    Translations:
+    - LanguageID: en
+      TranslatedText: RANKING
+    - LanguageID: vi
+      TranslatedText: "X\u1EBEP H\u1EA0NG"
+  - TextID: text_title_mailbox
+    Translations:
+    - LanguageID: en
+      TranslatedText: Mailbox
+    - LanguageID: vi
+      TranslatedText: "TH\u01AF"
+  - TextID: text_title_ads_reward
+    Translations:
+    - LanguageID: en
+      TranslatedText: Ads Reward
+    - LanguageID: vi
+      TranslatedText: "Ph\u1EA7n th\u01B0\u1EDFng Free"
+  - TextID: text_title_battle
+    Translations:
+    - LanguageID: en
+      TranslatedText: Battle
+    - LanguageID: vi
+      TranslatedText: "Chi\u1EBFn \u0111\u1EA5u"
+  - TextID: text_title_next_reward_in
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Next reward in:'
+    - LanguageID: vi
+      TranslatedText: "Ph\u1EA7n th\u01B0\u1EDFng ti\u1EBFp theo trong:"
+  - TextID: text_title_character_selection
+    Translations:
+    - LanguageID: en
+      TranslatedText: Character Selection
+    - LanguageID: vi
+      TranslatedText: "Ch\u1ECDn Nh\xE2n v\u1EADt"
+  - TextID: text_title_search_by_name
+    Translations:
+    - LanguageID: en
+      TranslatedText: Search by name...
+    - LanguageID: vi
+      TranslatedText: "T\xECm ki\u1EBFm theo t\xEAn..."
+  - TextID: text_title_can_upgrade
+    Translations:
+    - LanguageID: en
+      TranslatedText: Can Upgrade
+    - LanguageID: vi
+      TranslatedText: "C\xF3 th\u1EC3 N\xE2ng c\u1EA5p"
+  - TextID: text_title_order_by
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Order by:'
+    - LanguageID: vi
+      TranslatedText: "S\u1EAFp x\u1EBFp theo:"
+  - TextID: text_title_rarity
+    Translations:
+    - LanguageID: en
+      TranslatedText: Rarity
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED9 hi\u1EBFm"
+  - TextID: text_title_level
+    Translations:
+    - LanguageID: en
+      TranslatedText: Level
+    - LanguageID: vi
+      TranslatedText: "C\u1EA5p \u0111\u1ED9"
+  - TextID: text_title_mastery
+    Translations:
+    - LanguageID: en
+      TranslatedText: Mastery
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1ED9 th\xF4ng th\u1EA1o"
+  - TextID: text_title_sort_order_by
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Sort Order By:'
+    - LanguageID: vi
+      TranslatedText: "S\u1EAFp x\u1EBFp theo:"
+  - TextID: text_title_diamonds
+    Translations:
+    - LanguageID: en
+      TranslatedText: Diamonds
+    - LanguageID: vi
+      TranslatedText: "Kim c\u01B0\u01A1ng"
+  - TextID: text_title_diamonds_shop
+    Translations:
+    - LanguageID: en
+      TranslatedText: Diamonds Shop
+    - LanguageID: vi
+      TranslatedText: "C\u1EEDa h\xE0ng Kim c\u01B0\u01A1ng"
+  - TextID: text_title_icons
+    Translations:
+    - LanguageID: en
+      TranslatedText: Icons
+    - LanguageID: vi
+      TranslatedText: "Bi\u1EC3u t\u01B0\u1EE3ng"
+  - TextID: text_title_frames
+    Translations:
+    - LanguageID: en
+      TranslatedText: Frames
+    - LanguageID: vi
+      TranslatedText: Khung
+  - TextID: text_title_items
+    Translations:
+    - LanguageID: en
+      TranslatedText: Items
+    - LanguageID: vi
+      TranslatedText: "V\u1EADt ph\u1EA9m"
+  - TextID: text_title_currencies
+    Translations:
+    - LanguageID: en
+      TranslatedText: Currencies
+    - LanguageID: vi
+      TranslatedText: "Ti\u1EC1n t\u1EC7"
+  - TextID: text_title_adventure
+    Translations:
+    - LanguageID: en
+      TranslatedText: Adventure
+    - LanguageID: vi
+      TranslatedText: "Phi\xEAu l\u01B0u"
+  - TextID: text_title_ticket_required
+    Translations:
+    - LanguageID: en
+      TranslatedText: Ticket Required
+    - LanguageID: vi
+      TranslatedText: "Y\xEAu c\u1EA7u V\xE9"
+  - TextID: text_title_boss
+    Translations:
+    - LanguageID: en
+      TranslatedText: Boss
+    - LanguageID: vi
+      TranslatedText: Boss
+  - TextID: text_title_event
+    Translations:
+    - LanguageID: en
+      TranslatedText: Event
+    - LanguageID: vi
+      TranslatedText: "S\u1EF1 ki\u1EC7n"
+  - TextID: text_title_play
+    Translations:
+    - LanguageID: en
+      TranslatedText: ADVENTURE
+    - LanguageID: vi
+      TranslatedText: "PHI\xCAU L\u01AFU"
+  - TextID: text_title_complete
+    Translations:
+    - LanguageID: en
+      TranslatedText: Complete
+    - LanguageID: vi
+      TranslatedText: "Ho\xE0n th\xE0nh"
+  - TextID: text_title_player_exp
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Player EXP:'
+    - LanguageID: vi
+      TranslatedText: "KN Ng\u01B0\u1EDDi ch\u01A1i:"
+  - TextID: text_title_pass_exp
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Pass EXP:'
+    - LanguageID: vi
+      TranslatedText: "Kinh Nghi\u1EC7m:"
+  - TextID: text_title_character_exp
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Character EXP:'
+    - LanguageID: vi
+      TranslatedText: "KN Nh\xE2n v\u1EADt:"
+  - TextID: text_title_reward
+    Translations:
+    - LanguageID: en
+      TranslatedText: 'Reward:'
+    - LanguageID: vi
+      TranslatedText: "Ph\u1EA7n th\u01B0\u1EDFng:"
+  - TextID: text_title_stats
+    Translations:
+    - LanguageID: en
+      TranslatedText: Stats
+    - LanguageID: vi
+      TranslatedText: "Ch\u1EC9 s\u1ED1"
+  - TextID: text_title_detailed_stats
+    Translations:
+    - LanguageID: en
+      TranslatedText: Detailed Stats
+    - LanguageID: vi
+      TranslatedText: "Ch\u1EC9 s\u1ED1 chi ti\u1EBFt"
+  - TextID: text_title_upgrades
+    Translations:
+    - LanguageID: en
+      TranslatedText: Upgrades
+    - LanguageID: vi
+      TranslatedText: "N\xE2ng c\u1EA5p"
+  - TextID: text_title_runes
+    Translations:
+    - LanguageID: en
+      TranslatedText: Runes
+    - LanguageID: vi
+      TranslatedText: "Ng\u1ECDc"
+  - TextID: text_title_level_up
+    Translations:
+    - LanguageID: en
+      TranslatedText: Level Up
+    - LanguageID: vi
+      TranslatedText: "T\u0103ng c\u1EA5p"
+  - TextID: text_title_health
+    Translations:
+    - LanguageID: en
+      TranslatedText: Health
+    - LanguageID: vi
+      TranslatedText: "M\xE1u"
+  - TextID: text_title_damage
+    Translations:
+    - LanguageID: en
+      TranslatedText: Damage
+    - LanguageID: vi
+      TranslatedText: "S\xE1t th\u01B0\u01A1ng"
+  - TextID: text_title_energy
+    Translations:
+    - LanguageID: en
+      TranslatedText: Energy
+    - LanguageID: vi
+      TranslatedText: "N\u0103ng l\u01B0\u1EE3ng"
+  - TextID: text_title_select_rune_message
+    Translations:
+    - LanguageID: en
+      TranslatedText: Select a rune slot to display the runes available for that
+        slot.
+    - LanguageID: vi
+      TranslatedText: "Ch\u1ECDn m\u1ED9t \xF4 ng\u1ECDc \u0111\u1EC3 hi\u1EC3n th\u1ECB
+        c\xE1c ng\u1ECDc c\xF3 s\u1EB5n cho \xF4 \u0111\xF3."
+  - TextID: text_title_select
+    Translations:
+    - LanguageID: en
+      TranslatedText: Select
+    - LanguageID: vi
+      TranslatedText: "Ch\u1ECDn"
+  - TextID: text_title_new_player_rewards
+    Translations:
+    - LanguageID: en
+      TranslatedText: New Player Rewards
+    - LanguageID: vi
+      TranslatedText: "Ph\u1EA7n th\u01B0\u1EDFng T\xE2n th\u1EE7"
+  - TextID: text_title_new_player_rewards
+    Translations:
+    - LanguageID: en
+      TranslatedText: New Player Rewards
+    - LanguageID: vi
+      TranslatedText: "Ph\u1EA7n th\u01B0\u1EDFng T\xE2n th\u1EE7"
+  - TextID: text_title_login_x_days
+    Translations:
+    - LanguageID: en
+      TranslatedText: Log in for 7 days to earn amazing rewards
+    - LanguageID: vi
+      TranslatedText: "\u0110\u0103ng nh\u1EADp trong 7 ng\xE0y \u0111\u1EC3 nh\u1EADn
+        nh\u1EEFng ph\u1EA7n th\u01B0\u1EDFng tuy\u1EC7t v\u1EDDi"
+  - TextID: text_title_daily_rewards
+    Translations:
+    - LanguageID: en
+      TranslatedText: DAILY REWARD
+    - LanguageID: vi
+      TranslatedText: "Th\u01B0\u1EDFng H\xE0ng ng\xE0y"
+  - TextID: text_title_claim_completing_map
+    Translations:
+    - LanguageID: en
+      TranslatedText: Claim your rewards for completing the map
+    - LanguageID: vi
+      TranslatedText: "Nh\u1EADn ph\u1EA7n th\u01B0\u1EDFng c\u1EE7a b\u1EA1n khi
+        ho\xE0n th\xE0nh b\u1EA3n \u0111\u1ED3"
+  - TextID: text_globalchat
+    Translations:
+    - LanguageID: en
+      TranslatedText: GlobalChat
+    - LanguageID: vi
+      TranslatedText: "Chat Th\u1EBF Gi\u1EDBi"
+  - TextID: text_title_friends
+    Translations:
+    - LanguageID: en
+      TranslatedText: Friends
+    - LanguageID: vi
+      TranslatedText: "B\u1EA0N B\xC8"
+  - TextID: text_loading
+    Translations:
+    - LanguageID: en
+      TranslatedText: Loading...
+    - LanguageID: vi
+      TranslatedText: "\u0110ANG T\u1EA2I..."
+  - TextID: text_Multiplayer
+    Translations:
+    - LanguageID: en
+      TranslatedText: MultiPlayer Battle
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1EA4U CO-OP PVP"
+  - TextID: text_Coop
+    Translations:
+    - LanguageID: en
+      TranslatedText: CO-OP Battle
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1EA4U CO-OP"
+  - TextID: text_Pvp
+    Translations:
+    - LanguageID: en
+      TranslatedText: PVP Battle
+    - LanguageID: vi
+      TranslatedText: "\u0110\u1EA4U PVP"
+  - TextID: text_Players
+    Translations:
+    - LanguageID: en
+      TranslatedText: PLAYERS
+    - LanguageID: vi
+      TranslatedText: "NHI\u1EC0U NG\u01AF\u1EDCI CH\u01A0I"
+  - TextID: text_Select
+    Translations:
+    - LanguageID: en
+      TranslatedText: SELECT COOP & PVP MODE
+    - LanguageID: vi
+      TranslatedText: "CH\u1ECCN CH\u1EBE \u0110\u1ED8 CH\u01A0I"
+  - TextID: text_forget
+    Translations:
+    - LanguageID: en
+      TranslatedText: FORGET PASSWORD?
+    - LanguageID: vi
+      TranslatedText: "QU\xCAN M\u1EACT KH\u1EA8U?"
+  - TextID: text_display_create_account
+    Translations:
+    - LanguageID: en
+      TranslatedText: DON'T HAVE AN ACCOUNT?
+    - LanguageID: vi
+      TranslatedText: "CH\u01AFA C\xD3 T\xC0I KHO\u1EA2N?"
+  - TextID: text_display_UI
+    Translations:
+    - LanguageID: en
+      TranslatedText: ----------OR LOGIN WITH----------
+    - LanguageID: vi
+      TranslatedText: "----------HO\u1EB6C \u0110\u0102NG NH\u1EACP V\u1EDAI----------"
+  - TextID: text_UI_create_account
+    Translations:
+    - LanguageID: en
+      TranslatedText: CREATE ACCOUNT
+    - LanguageID: vi
+      TranslatedText: "T\u1EA0O T\xC0I KHO\u1EA2N"
+  - TextID: text_Return
+    Translations:
+    - LanguageID: en
+      TranslatedText: RETURN
+    - LanguageID: vi
+      TranslatedText: "TR\u1EDE L\u1EA0I"
+  - TextID: text_UI_Forget
+    Translations:
+    - LanguageID: en
+      TranslatedText: FORGET PASSWORD
+    - LanguageID: vi
+      TranslatedText: "QU\xCAN M\u1EACT KH\u1EA8U"
+  - TextID: text_sendOTP
+    Translations:
+    - LanguageID: en
+      TranslatedText: GET NEW PASS
+    - LanguageID: vi
+      TranslatedText: "L\u1EA4Y M\u1EACT KH\u1EA8U"
+  - TextID: text_aichat
+    Translations:
+    - LanguageID: en
+      TranslatedText: GAME ASSISTANT
+    - LanguageID: vi
+      TranslatedText: "TR\u1EE2 L\xDD GAME"
+  - TextID: text_create_or_join
+    Translations:
+    - LanguageID: en
+      TranslatedText: CREATE OR JOIN
+    - LanguageID: vi
+      TranslatedText: "T\u1EA0O PH\xD2NG HO\u1EB6C THAM GIA"
+  - TextID: text_join
+    Translations:
+    - LanguageID: en
+      TranslatedText: JOIN ROOM
+    - LanguageID: vi
+      TranslatedText: "THAM GIA PH\xD2NG"
+  - TextID: text_join_button
+    Translations:
+    - LanguageID: en
+      TranslatedText: JOIN
+    - LanguageID: vi
+      TranslatedText: THAM GIA
+  - TextID: text_session_code
+    Translations:
+    - LanguageID: en
+      TranslatedText: ENTER SESSION CODE
+    - LanguageID: vi
+      TranslatedText: "NH\u1EACP M\xC3 PH\xD2NG"
+  - TextID: text_auto_join_button
+    Translations:
+    - LanguageID: en
+      TranslatedText: AUTO JOIN
+    - LanguageID: vi
+      TranslatedText: "V\xC0O NG\u1EAAU NHI\xCAN"
+  - TextID: text_create_room
+    Translations:
+    - LanguageID: en
+      TranslatedText: CREATE ROOM
+    - LanguageID: vi
+      TranslatedText: "T\u1EA0O PH\xD2NG"
+  - TextID: text_start_game
+    Translations:
+    - LanguageID: en
+      TranslatedText: START GAME
+    - LanguageID: vi
+      TranslatedText: "V\xC0O TR\u1EACN"
+  - TextID: text_Cancel
+    Translations:
+    - LanguageID: en
+      TranslatedText: CANCEL
+    - LanguageID: vi
+      TranslatedText: "THO\xC1T"
+  - TextID: text_select_map
+    Translations:
+    - LanguageID: en
+      TranslatedText: SELECT MAP
+    - LanguageID: vi
+      TranslatedText: "CH\u1ECCN B\u1EA2N \u0110\u1ED2"
+  - TextID: text_room
+    Translations:
+    - LanguageID: en
+      TranslatedText: ROOM
+    - LanguageID: vi
+      TranslatedText: "PH\xD2NG"
+  - TextID: text_room_code
+    Translations:
+    - LanguageID: en
+      TranslatedText: ROOM CODE
+    - LanguageID: vi
+      TranslatedText: "M\xC3 PH\xD2NG"
+  - TextID: text_battle
+    Translations:
+    - LanguageID: en
+      TranslatedText: BATTLE
+    - LanguageID: vi
+      TranslatedText: "V\xC0O TR\u1EACN"
+  - TextID: text_friend_list
+    Translations:
+    - LanguageID: en
+      TranslatedText: FRIEND LIST
+    - LanguageID: vi
+      TranslatedText: "DANH S\xC1CH B\u1EA0N B\xC8"
+  - TextID: text_friend_description
+    Translations:
+    - LanguageID: en
+      TranslatedText: YOU DON'T HAVE ANY FRIENDS ADDED YET
+    - LanguageID: vi
+      TranslatedText: "B\u1EA0N CH\u01AFA TH\xCAM B\u1EA0N B\xC8"
+  - TextID: text_add_friend
+    Translations:
+    - LanguageID: en
+      TranslatedText: ADD FRIEND
+    - LanguageID: vi
+      TranslatedText: "TH\xCAM B\u1EA0N B\xC8"
+  - TextID: text_friend_requests
+    Translations:
+    - LanguageID: en
+      TranslatedText: FRIEND REQUESTS
+    - LanguageID: vi
+      TranslatedText: "Y\xCAU C\u1EA6U"
+  - TextID: text_blocked
+    Translations:
+    - LanguageID: en
+      TranslatedText: BLOCKED
+    - LanguageID: vi
+      TranslatedText: "CH\u1EB6N"
+  - TextID: text_coop_invitation
+    Translations:
+    - LanguageID: en
+      TranslatedText: COOP INVITATION
+    - LanguageID: vi
+      TranslatedText: "L\u1EDCI M\u1EDCI \u0110\u1EA4U C\xD9NG"
+  - TextID: text_decline
+    Translations:
+    - LanguageID: en
+      TranslatedText: DECLINE
+    - LanguageID: vi
+      TranslatedText: "T\u1EEA CH\u1ED0I"
+  - TextID: text_accept
+    Translations:
+    - LanguageID: en
+      TranslatedText: ACCEPT
+    - LanguageID: vi
+      TranslatedText: "CH\u1EA4P NH\u1EACN"
